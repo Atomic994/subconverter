@@ -1278,3 +1278,5 @@ DOMAIN-SUFFIX,pictures.ha1.one
 DOMAIN-SUFFIX,images.wa1.one
 DOMAIN-SUFFIX,images.ta1.one
 DOMAIN-SUFFIX,images.ha1.one
+# --- 智谱 z.ai 国内站：必须直连 ---
+DOMAIN-SUFFIX,zchat.z.ai
