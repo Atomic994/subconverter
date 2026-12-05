@@ -1280,3 +1280,7 @@ DOMAIN-SUFFIX,images.ta1.one
 DOMAIN-SUFFIX,images.ha1.one
 # --- 智谱 z.ai 国内站：必须直连 ---
 DOMAIN-SUFFIX,zchat.z.ai
+
+# --- Google Play 下载 CDN：必须直连 ---
+DOMAIN-SUFFIX,xn--ngstr-lra8j.com
+DOMAIN-SUFFIX,gvt1-cn.com
